@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#70c5ce">
+  <title>Flappy Bird</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game-shell">
+    <header class="topbar">
+      <a class="brand" href="./" aria-label="Flappy Bird home">🐤 <span>FLAPPY</span></a>
+      <div class="best-score">BEST <strong id="bestScore">0</strong></div>
+    </header>
+
+    <section class="game-card" aria-label="Flappy Bird game">
+      <canvas id="game" width="400" height="600" aria-label="Game area. Press Space or tap to flap."></canvas>
+      <div class="overlay" id="overlay">
+        <div class="panel">
+          <div class="bird-icon" aria-hidden="true">🐤</div>
+          <p class="eyebrow" id="eyebrow">A tiny bird. A big adventure.</p>
+          <h1 id="title">Flappy Bird</h1>
+          <p class="instructions" id="instructions">Tap, click, or press <kbd>Space</kbd> to fly through the pipes.</p>
+          <button id="startButton" type="button">Let’s fly!</button>
+        </div>
+      </div>
+      <div class="score-display" id="scoreDisplay" aria-live="polite" hidden>0</div>
+    </section>
+
+    <footer><span>Made for fun</span><span>Tap / Click / Space to flap</span></footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
